@@ -1,0 +1,67 @@
+* {
+    margin: 0;         /* Elimina los márgenes predeterminados de todos los elementos */
+    padding: 0;       /* Elimina el relleno predeterminado de todos los elementos */
+    box-sizing: border-box; /* Hace que el ancho y alto incluyan el padding y borde */
+    font-family: sans-serif; /* Establece la fuente predeterminada sin serifa para todos los elementos */
+}
+
+body {
+    min-height: 100vh;    /* Establece la altura mínima al 100% de la altura de la ventana */
+    background-color: #232323; /* Fondo oscuro para toda la página */
+    display: grid;        /* Usa grid para centrar la calculadora */
+    place-items: center;  /* Centra la calculadora vertical y horizontalmente */
+}
+
+.calculadora {
+    background-color: #48bfff; /* Color azul de fondo para la calculadora */
+    color: white;         /* Color de texto blanco */
+    width: 350px;         /* Ancho fijo de la calculadora */
+    max-width: 100%;      /* Asegura que no sea más ancha que la pantalla */
+    padding: 1.5rem;      /* Espacio interno alrededor de los botones */
+    border-radius: 1.5rem; /* Bordes redondeados para la calculadora */
+    display: grid;        /* Usa grid para organizar los botones */
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas de igual tamaño */
+    gap: .5rem;           /* Espacio entre los botones */
+    box-shadow: 0 0 20px #48bfff; /* Efecto de brillo alrededor de la calculadora */
+}
+
+.pantalla {
+    grid-column: 1 / 5;   /* La pantalla ocupa las 4 columnas */
+    background-color: #090C31; /* Fondo azul oscuro para la pantalla */
+    padding: 1.5rem;      /* Espacio interno para la pantalla */
+    font-size: 2rem;      /* Tamaño grande para los números */
+    text-align: right;    /* Alinea los números a la derecha */
+    border-radius: .5rem; /* Bordes redondeados para la pantalla */
+    margin-bottom: 1.5rem; /* Espacio debajo de la pantalla */
+    font-family: monospace; /* Fuente de ancho fijo para los números */
+    font-weight: bold;    /* Texto en negrita para mejor visibilidad */
+}
+
+.btn {
+    background-color: #006da7; /* Color azul para los botones */
+    color: white;         /* Texto blanco para los botones */
+    border: 0;            /* Sin bordes en los botones */
+    padding: 1.5rem .5rem; /* Espacio interno para los botones */
+    display: flex;        /* Usa flexbox para centrar el texto */
+    justify-content: center; /* Centra horizontalmente el texto */
+    align-items: center;  /* Centra verticalmente el texto */
+    border-radius: .5rem; /* Bordes redondeados para los botones */
+    cursor: pointer;      /* Cambia el cursor a mano al pasar sobre botones */
+}
+
+.btn:hover {
+    background-color: #004f78; /* Color más oscuro al pasar el cursor */
+}
+
+#cero {
+    grid-column: span 2;  /* El botón cero ocupa 2 columnas */
+}
+
+#igual {
+    grid-row: span 2;     /* El botón igual ocupa 2 filas */
+    background-color: #e65766; /* Color rojo para el botón igual */
+}
+
+#igual:hover {
+    background-color: #e6394a; /* Color rojo más oscuro al pasar el cursor */
+}
